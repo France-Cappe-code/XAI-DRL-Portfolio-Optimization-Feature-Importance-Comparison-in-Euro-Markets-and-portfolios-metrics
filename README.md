@@ -1,0 +1,2 @@
+# XAI-DRL-Portfolio-Optimization-Feature-Importance-Comparison-in-Euro-Markets-and-portfolios-metrics
+DRL (REINFORCE) agent optimizes daily asset allocation (6 European markets) to maximize Sharpe Ratio (2019-2025). Key: Explainable AI (Integrated Gradients) determines feature importance (RSI, MACD, etc.), compared with Ridge Regression to quantify the DRL policy's alignment with a statistical benchmark. This notebook is not a financial advisor.
